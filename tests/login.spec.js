@@ -17,7 +17,7 @@ test.describe('Login', () => {
     await loginPage.goto();
   });
 
-  test.skip('entra com usuario e senha', async () => {
+  test('entra com usuario e senha', async () => {
     await loginPage.login(users.standard, PASSWORD);
     await inventoryPage.expectLoaded();
     await inventoryPage.expectProductCount(6);

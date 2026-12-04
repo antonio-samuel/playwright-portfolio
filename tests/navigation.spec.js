@@ -21,7 +21,7 @@ test.describe('Navegacao (usuario logado)', () => {
 
     await page.getByTestId('back-to-products').click();
     await expect(page).toHaveURL(/inventory\.html/);
-    await expect(page.getByTestId('title')).toHaveText('Produtos');
+    await expect(page.getByTestId('title')).toHaveText('Products');
   });
 
   test('vai ate o carrinho e volta para continuar comprando', async ({ page }) => {
